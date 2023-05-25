@@ -1,4 +1,4 @@
-Welcome to the Youtube-API wiki!
+Welcome to the Youtube Data Analyzer wiki!
 
 # Youtube Data Analyzer
 
