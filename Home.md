@@ -5,8 +5,6 @@ Welcome to the Youtube-API wiki!
 This project is a data analysis tool for YouTube. It uses Google's YouTube Data API v3 to fetch details about channels and videos on YouTube. The data fetched includes details such as channel IDs, video IDs, video titles, upload dates, view counts, like counts, and comment counts. The tool saves this data in a PostgreSQL database for further analysis.
 
 # Table of Contents
-- [Project Title](#project-title)
-- [Description](#description)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Data](#data)
